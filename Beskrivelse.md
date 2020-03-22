@@ -1,4 +1,4 @@
-# Beskrivele
+# Beskrivelse
 
 ## Tabeller
 
