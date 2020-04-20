@@ -1,1 +1,1 @@
-[Tabell-over-geografisk-fordeling](https://project-lavinia.github.io/forklaringer##Tabell-over-geografisk-fordeling)
+[Tabell-over-geografisk-fordeling](https://project-lavinia.github.io/forklaringer)
