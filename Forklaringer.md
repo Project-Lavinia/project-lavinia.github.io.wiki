@@ -5,7 +5,7 @@
 [5]: #geografisk-fordeling-av-utjevningsmandater
 [6]: #justert-restkvotient
 [7]: #fordeling-av-utjevningsmandater-p\&#229;-partier
-[8]: ../Menyer#restkvotienter
+[8]: ../wiki/Menyer#restkvotienter
 [9]: #stortingsvalg-med-d’Hondts-metode
 
 Denne seksjonen forklarer de tekniske delene av valgordningen.
