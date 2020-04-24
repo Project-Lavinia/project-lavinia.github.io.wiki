@@ -1,9 +1,9 @@
-[1]: menu.md#utjevningsmandater
-[2]: menu.md#sperregrense
-[3]: forklaringer.md#beregningsmetoder
-[4]: menu.md#valgt-metode
-[5]: forklaringer.md#geografisk-fordeling-av-distriktsmandater
-[6]: menu.md#arealfaktor
+[1]: ../menyer#utjevningsmandater
+[2]: ../menyer#sperregrense
+[3]: ../forklaringer.md#beregningsmetoder
+[4]: ../menyer#valgt-metode
+[5]: ../forklaringer#geografisk-fordeling-av-distriktsmandater
+[6]: ../menyer#arealfaktor
 
 # Spørsmål du kan bruke Lavinia til å finne svar på
 
