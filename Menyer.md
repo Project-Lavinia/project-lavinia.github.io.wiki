@@ -1,10 +1,10 @@
-[1]: ./forklaringer.md#stortingsvalg-med-sainte-lagu&#235;s-metode
-[2]: ./forklaringer.md#justert-restkvotient
-[3]: ./forklaringer.md#beregningsmetoder
-[4]: ./forklaringer.md#geografisk-fordeling-av-distriktsmandater
-[5]: ./forklaringer.md#tabell-over-geografisk-fordeling
-[6]: ./forklaringer.md#utregning-med-arealfaktor
-[7]: ./forklaringer.md#margin-til-sistemandatet
+[1]: ../wiki/forklaringer#stortingsvalg-med-sainte-lagu&#235;s-metode
+[2]: ../wiki/forklaringer#justert-restkvotient
+[3]: ../wiki/forklaringer#beregningsmetoder
+[4]: ../wiki/forklaringer#geografisk-fordeling-av-distriktsmandater
+[5]: ../wiki/forklaringer#tabell-over-geografisk-fordeling
+[6]: ../wiki/forklaringer#utregning-med-arealfaktor
+[7]: ../wiki/forklaringer#margin-til-sistemandatet
 
 # Menu
 
