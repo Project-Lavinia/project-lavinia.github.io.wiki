@@ -1,6 +1,3 @@
-
-# Forklaringer
-
 [1]: #stortingsvalg-med-sainte-lagu&#235;s-metode
 [2]: #tabell-over-geografisk-fordeling
 [3]: #geografisk-fordeling-av-distriktsmandater
@@ -11,7 +8,7 @@
 [8]: ./menu.md#restkvotienter
 [9]: #stortingsvalg-med-d’Hondts-metode
 
-Denne seksjonen forklarerer de tekniske delene av valgordningen.
+Denne seksjonen forklarer de tekniske delene av valgordningen.
 
 ## Geografisk fordeling av distriktsmandater
 
