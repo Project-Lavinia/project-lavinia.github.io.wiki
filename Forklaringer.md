@@ -273,7 +273,7 @@ _Merk at partier under sperregrensen (4 prosent oppslutning på landsbasis) er i
 
 For å fordele utjevningsmandatene på fylkene så må [justerte restkvotienter][6] regnes ut for partiene i hvert fylke. Dette regnestykket gjøres kun for partiene som skal ha utjevningsmandater.
 
-**Vi tar for oss stortingsvalget i 2017 som eksempel:**  
+### Eksempel: Stortingsvalget i 2017  
 Alle restkvotiene samles i en lang rekke, rangert fra størst til minst. Den største restkvotienten er Høyres 0,5757 i Finnmark. Høyre vinner derfor det første utjevningsmandatet. Så får de fem partiene sine utjevningsmandater alt etter hvor store restkvotientene deres er. I og med at det bare er ett utjevningsmandat i hvert fylke, kan man stryke restkvotientene for de partiene som ikke har vunnet mandatet i dette fylket. Det nittende og siste utjevningsmandatet vinnes av Venstre i Nord-Trøndelag med restkvotienten 0,0897. Legg merke til at flere av de andre partiene har større restkvotient enn Venstre i dette fylket. Men de andre partiene har fått det antall utjevningsmandater de skal ha når jeg er kommeet så langt i prosessen, så deres restkvotienter teller ikke.
 
 Se [tabell over justerte restkvotienter i Lavinia][8].
