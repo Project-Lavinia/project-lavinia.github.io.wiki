@@ -19,21 +19,21 @@ politikere og ledere.
 
 ## Tabeller og oversikt
 
-   [Fylker](menu.md#fylker)  
-   [Landsoversikt](menu.md#landsoversikt)  
-   [Utjevingsmandater](menu.md#utjevingsmandater)  
-   [Restkvotienter](menu.md#restkvotienter)  
-   [Fylkesfordeling av mandater](menu.md#fylkesfordeling-av-mandater)  
-   [Enkeltfylke](menu.md#enkeltfylke)  
+   [Fylker](../menyer#fylker)  
+   [Landsoversikt](../menyer#landsoversikt)  
+   [Utjevingsmandater](../menyer#utjevingsmandater)  
+   [Restkvotienter](../menyer#restkvotienter)  
+   [Fylkesfordeling av mandater](../menyer#fylkesfordeling-av-mandater)  
+   [Enkeltfylke](../menyer#enkeltfylke)  
 
 ## Endringsmuligheter
 
-   [Velg år for stortingsvalg](menu.md#menyer)  
-   [Beregningsmetode](menu.md#valgt-metode)  
-   [Første delingstall](menu.md#første-delingstall)  
-   [Sperregrense](menu.md#sperregrense)  
-   [Sperregrense for distriktsmandater](menu.md#sperregrense-for-distriktsmandat)  
-   [Antall utjevningsmandater](menu.md#utjevningsmandater)  
-   [Antall distriktsmandater](menu.md#distriktsmandater)  
-   [Arealfaktor](menu.md#arealfaktor)  
-   [Disproporsjonalitetsindeks](menu.md#disproporsjonalitetsindeks)  
+   [Velg år for stortingsvalg](../menyer#menyer)  
+   [Beregningsmetode](../menyer#valgt-metode)  
+   [Første delingstall](../menyer#første-delingstall)  
+   [Sperregrense](../menyer#sperregrense)  
+   [Sperregrense for distriktsmandater](../menyer#sperregrense-for-distriktsmandat)  
+   [Antall utjevningsmandater](../menyer#utjevningsmandater)  
+   [Antall distriktsmandater](../menyer#distriktsmandater)  
+   [Arealfaktor](../menyer#arealfaktor)  
+   [Disproporsjonalitetsindeks](../menyer#disproporsjonalitetsindeks)  
