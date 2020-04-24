@@ -1,4 +1,4 @@
-[Menyer](../Menyer)  
-[Forklaringer](../forklaringer)  
-[Oppgaver](../oppgaver)  
-[Ordliste](../ordliste) 
+[Menyer](../wiki/Menyer)  
+[Forklaringer](../wiki/forklaringer)  
+[Oppgaver](../wiki/oppgaver)  
+[Ordliste](../wiki/ordliste) 
