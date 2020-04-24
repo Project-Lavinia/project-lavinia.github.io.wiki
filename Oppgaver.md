@@ -1,6 +1,6 @@
 [1]: ../wiki/menyer#utjevningsmandater
 [2]: ../wiki/menyer#sperregrense
-[3]: ../wiki/forklaringer.md#beregningsmetoder
+[3]: ../wiki/forklaringer#beregningsmetoder
 [4]: ../wiki/menyer#valgt-metode
 [5]: ../wiki/forklaringer#geografisk-fordeling-av-distriktsmandater
 [6]: ../wiki/menyer#arealfaktor
