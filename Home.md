@@ -11,4 +11,6 @@ Applikasjonen er utviklet av:
 * [simendag](https://github.com/simendag)
 * Øyvind Sørby
 
+Prosjektet er finansiert av Universitetet i Oslo og Kommunal- og moderniseringsdepartementet.
+
 **Lavinias wikiside finner du her [https://project-lavinia.github.io/](https://project-lavinia.github.io/)**
