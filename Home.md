@@ -5,4 +5,10 @@ Hvilke partier vinner eller taper på et høyere eller lavere første delingstal
 
 Lavinia bygger videre på programmet Celius som er utviklet av professor Bernt Aardal. Celius var oppkalt etter stortingsmann og kemner Celius i Nils Kjærs komedie Det lykkelige valg (Det lykkelige valg, Oslo: Gyldendal Norsk Forlag, 1971). Lavinia er derimot oppkalt etter Celius kone som overtok stortingsvervet etter sin mann, og markerer at valgkanalen er blitt en viktig kanal for kvinnelige politikere og ledere.
 
-**Lavinia sin wikiside finner du her [https://project-lavinia.github.io/](https://project-lavinia.github.io/)**
+Applikasjonen er utviklet av:
+* Bernt Aardal
+* Anders Jakob Sivesind (prosjektleder)
+* [simendag](https://github.com/simendag)
+* Øyvind Sørby
+
+**Lavinias wikiside finner du her [https://project-lavinia.github.io/](https://project-lavinia.github.io/)**
